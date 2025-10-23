@@ -1,0 +1,19 @@
+{
+  "service": {
+    "name": "embedding-ms",
+    "version": "2.0.0",
+    "debug": false
+  },
+  "sqs": {
+    "queues": {
+      "input": "embedding",
+      "output": "inserting"
+    }
+  },
+  "embedding": {
+    "embedding_model_name": "gemini-embedding-001",
+    "output_dimensionality": 768,
+    "provider": "gemini",
+    "max_retries": 5
+  }
+}
